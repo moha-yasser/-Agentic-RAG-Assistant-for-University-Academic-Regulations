@@ -1,0 +1,1910 @@
+[
+ {
+  "code": "UNR1404",
+  "name_en": "French Language",
+  "name_ar": "اللغة الفرنسية",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "French Language — plan semester 1, AI program.",
+  "description_ar": "اللغة الفرنسية — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1601",
+  "name_en": "Climate Change and Water Management",
+  "name_ar": "التغير المناخي وإدارة المياه",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Climate Change and Water Management — plan semester 1, AI program.",
+  "description_ar": "التغير المناخي وإدارة المياه — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR2505",
+  "name_en": "Introduction To Cinematography",
+  "name_ar": "مقدمة في السينما",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Introduction To Cinematography — plan semester 1, AI program.",
+  "description_ar": "مقدمة في السينما — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR2603",
+  "name_en": "Environmental Sciences & Technology",
+  "name_ar": "العلوم والتكنولوجيا البيئية",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Environmental Sciences & Technology — plan semester 1, AI program.",
+  "description_ar": "العلوم والتكنولوجيا البيئية — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1402",
+  "name_en": "Arabic Language",
+  "name_ar": "اللغة العربية",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Arabic Language — plan semester 1, AI program.",
+  "description_ar": "اللغة العربية — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR2604",
+  "name_en": "Safety and Risk Assessment",
+  "name_ar": "السلامة وتقييم المخاطر",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Safety and Risk Assessment — plan semester 1, AI program.",
+  "description_ar": "السلامة وتقييم المخاطر — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1502",
+  "name_en": "History of Egyptian Art",
+  "name_ar": "تاريخ الفن المصري",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "History of Egyptian Art — plan semester 1, AI program.",
+  "description_ar": "تاريخ الفن المصري — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS1101",
+  "name_en": "Introduction To Computing",
+  "name_ar": "مقدمة في الحوسبة",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Introduction To Computing — plan semester 1, AI program.",
+  "description_ar": "مقدمة في الحوسبة — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIS1000",
+  "name_en": "Introduction To Information Systems",
+  "name_ar": "مقدمة في نظم المعلومات",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Introduction To Information Systems — plan semester 1, AI program.",
+  "description_ar": "مقدمة في نظم المعلومات — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1501",
+  "name_en": "Art Appreciation",
+  "name_ar": "تذوق الفن",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Art Appreciation — plan semester 1, AI program.",
+  "description_ar": "تذوق الفن — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR2504",
+  "name_en": "Introduction To Photography",
+  "name_ar": "مقدمة في التصوير",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Introduction To Photography — plan semester 1, AI program.",
+  "description_ar": "مقدمة في التصوير — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1503",
+  "name_en": "Music and Civilization",
+  "name_ar": "الموسيقى والحضارة",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Music and Civilization — plan semester 1, AI program.",
+  "description_ar": "الموسيقى والحضارة — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "GLA0001",
+  "name_en": "Remedial English",
+  "name_ar": "اللغة الإنجليزية التأهيلية",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Remedial English — plan semester 1, AI program.",
+  "description_ar": "اللغة الإنجليزية التأهيلية — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1103",
+  "name_en": "ICT Skills",
+  "name_ar": "مهارات تكنولوجيا المعلومات",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "ICT Skills — plan semester 1, AI program.",
+  "description_ar": "مهارات تكنولوجيا المعلومات — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1602",
+  "name_en": "Sustainable Development",
+  "name_ar": "التنمية المستدامة",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Sustainable Development — plan semester 1, AI program.",
+  "description_ar": "التنمية المستدامة — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "EBA1203",
+  "name_en": "Calculus I",
+  "name_ar": "التفاضل والتكامل 1",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "basic_science",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Calculus I — plan semester 1, AI program.",
+  "description_ar": "التفاضل والتكامل 1 — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1102",
+  "name_en": "Creativity and Innovation",
+  "name_ar": "الإبداع والابتكار",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Creativity and Innovation — plan semester 1, AI program.",
+  "description_ar": "الإبداع والابتكار — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1302",
+  "name_en": "Fundamentals of Business",
+  "name_ar": "أساسيات إدارة الأعمال",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Fundamentals of Business — plan semester 1, AI program.",
+  "description_ar": "أساسيات إدارة الأعمال — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1405",
+  "name_en": "German Language",
+  "name_ar": "اللغة الألمانية",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "German Language — plan semester 1, AI program.",
+  "description_ar": "اللغة الألمانية — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1406",
+  "name_en": "Spanish Language",
+  "name_ar": "اللغة الإسبانية",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Spanish Language — plan semester 1, AI program.",
+  "description_ar": "اللغة الإسبانية — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "EBA1110",
+  "name_en": "Physics",
+  "name_ar": "الفيزياء",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "basic_science",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Physics — plan semester 1, AI program.",
+  "description_ar": "الفيزياء — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1403",
+  "name_en": "Academic English",
+  "name_ar": "الإنجليزية الأكاديمية",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 1,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "GLA0001"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Academic English — plan semester 1, AI program.",
+  "description_ar": "الإنجليزية الأكاديمية — الفصل 1 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "EBA1300",
+  "name_en": "Biochemistry",
+  "name_ar": "الكيمياء الحيوية",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 2,
+  "category": "basic_science",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Biochemistry — plan semester 2, AI program.",
+  "description_ar": "الكيمياء الحيوية — الفصل 2 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CNC1401",
+  "name_en": "Entrepreneurship Skills",
+  "name_ar": "مهارات ريادة الأعمال",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 2,
+  "category": "faculty",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Entrepreneurship Skills — plan semester 2, AI program.",
+  "description_ar": "مهارات ريادة الأعمال — الفصل 2 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "EBA1107",
+  "name_en": "Quantum Physics",
+  "name_ar": "فيزياء الكم",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 2,
+  "category": "basic_science",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "EBA1110"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Quantum Physics — plan semester 2, AI program.",
+  "description_ar": "فيزياء الكم — الفصل 2 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "EBA1204",
+  "name_en": "Calculus II",
+  "name_ar": "التفاضل والتكامل 2",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 2,
+  "category": "basic_science",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "EBA1203"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Calculus II — plan semester 2, AI program.",
+  "description_ar": "التفاضل والتكامل 2 — الفصل 2 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR2101",
+  "name_en": "Communication and Presentation Skills",
+  "name_ar": "مهارات الاتصال والعرض",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 2,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "UNR1403"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Communication and Presentation Skills — plan semester 2, AI program.",
+  "description_ar": "مهارات الاتصال والعرض — الفصل 2 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS1001",
+  "name_en": "Discrete Structures",
+  "name_ar": "الهياكل المتقطعة",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 2,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS1101"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Discrete Structures — plan semester 2, AI program.",
+  "description_ar": "الهياكل المتقطعة — الفصل 2 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS1302",
+  "name_en": "Problem Solving and Programming",
+  "name_ar": "حل المشكلات والبرمجة",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 2,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS1101"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Problem Solving and Programming — plan semester 2, AI program.",
+  "description_ar": "حل المشكلات والبرمجة — الفصل 2 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "EBA1106",
+  "name_en": "Advanced Physics",
+  "name_ar": "فيزياء متقدمة",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 2,
+  "category": "basic_science",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "EBA1110"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Advanced Physics — plan semester 2, AI program.",
+  "description_ar": "فيزياء متقدمة — الفصل 2 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "UNR1407",
+  "name_en": "Academic Writing",
+  "name_ar": "الكتابة الأكاديمية",
+  "credits": null,
+  "level": 1,
+  "plan_semester": 2,
+  "category": "university",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "UNR1403"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Academic Writing — plan semester 2, AI program.",
+  "description_ar": "الكتابة الأكاديمية — الفصل 2 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS2201",
+  "name_en": "Introduction To Networks",
+  "name_ar": "مقدمة في الشبكات",
+  "credits": null,
+  "level": 2,
+  "plan_semester": 3,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS1302"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Introduction To Networks — plan semester 3, AI program.",
+  "description_ar": "مقدمة في الشبكات — الفصل 3 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS2303",
+  "name_en": "Object-oriented Programming",
+  "name_ar": "البرمجة الشيئية",
+  "credits": null,
+  "level": 2,
+  "plan_semester": 3,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS1302"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Object-oriented Programming — plan semester 3, AI program.",
+  "description_ar": "البرمجة الشيئية — الفصل 3 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS2102",
+  "name_en": "Digital Logic Design",
+  "name_ar": "تصميم المنطق الرقمي",
+  "credits": null,
+  "level": 2,
+  "plan_semester": 3,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS1101"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Digital Logic Design — plan semester 3, AI program.",
+  "description_ar": "تصميم المنطق الرقمي — الفصل 3 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIS2101",
+  "name_en": "Database Systems",
+  "name_ar": "نظم قواعد البيانات",
+  "credits": null,
+  "level": 2,
+  "plan_semester": 3,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS1302"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Database Systems — plan semester 3, AI program.",
+  "description_ar": "نظم قواعد البيانات — الفصل 3 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "EBA2204",
+  "name_en": "Linear Algebra",
+  "name_ar": "الجبر الخطي",
+  "credits": null,
+  "level": 2,
+  "plan_semester": 3,
+  "category": "basic_science",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "EBA1204"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Linear Algebra — plan semester 3, AI program.",
+  "description_ar": "الجبر الخطي — الفصل 3 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "EBA2203",
+  "name_en": "Probability & Statistics",
+  "name_ar": "الاحتمالات والإحصاء",
+  "credits": null,
+  "level": 2,
+  "plan_semester": 3,
+  "category": "basic_science",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "EBA1204"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Probability & Statistics — plan semester 3, AI program.",
+  "description_ar": "الاحتمالات والإحصاء — الفصل 3 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS2103",
+  "name_en": "Introduction To Computer Architecture",
+  "name_ar": "مقدمة في معمارية الحاسب",
+  "credits": null,
+  "level": 2,
+  "plan_semester": 4,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS2102"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Introduction To Computer Architecture — plan semester 4, AI program.",
+  "description_ar": "مقدمة في معمارية الحاسب — الفصل 4 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCY2001",
+  "name_en": "Introduction To Cybersecurity",
+  "name_ar": "مقدمة في الأمن السيبراني",
+  "credits": null,
+  "level": 2,
+  "plan_semester": 4,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS2201"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Introduction To Cybersecurity — plan semester 4, AI program.",
+  "description_ar": "مقدمة في الأمن السيبراني — الفصل 4 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS2401",
+  "name_en": "Data Structures and Algorithms",
+  "name_ar": "هياكل البيانات والخوارزميات",
+  "credits": null,
+  "level": 2,
+  "plan_semester": 4,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS2303"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Data Structures and Algorithms — plan semester 4, AI program.",
+  "description_ar": "هياكل البيانات والخوارزميات — الفصل 4 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS2304",
+  "name_en": "Advanced Programming Applications",
+  "name_ar": "تطبيقات برمجة متقدمة",
+  "credits": null,
+  "level": 2,
+  "plan_semester": 4,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS2303"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Advanced Programming Applications — plan semester 4, AI program.",
+  "description_ar": "تطبيقات برمجة متقدمة — الفصل 4 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS2305",
+  "name_en": "Web Programming",
+  "name_ar": "برمجة الويب",
+  "credits": null,
+  "level": 2,
+  "plan_semester": 4,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CIS2101"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Web Programming — plan semester 4, AI program.",
+  "description_ar": "برمجة الويب — الفصل 4 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CSE2001",
+  "name_en": "Introduction To Software Engineering",
+  "name_ar": "مقدمة في هندسة البرمجيات",
+  "credits": null,
+  "level": 2,
+  "plan_semester": 4,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CIS1000",
+   "CCS2303"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Introduction To Software Engineering — plan semester 4, AI program.",
+  "description_ar": "مقدمة في هندسة البرمجيات — الفصل 4 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3200",
+  "name_en": "Professional Training in Mobile App Programming",
+  "name_ar": "تدريب مهني في برمجة تطبيقات الموبايل",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 5,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Mobile App Programming — plan semester 5, AI program.",
+  "description_ar": "تدريب مهني في برمجة تطبيقات الموبايل — الفصل 5 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "EBA3201",
+  "name_en": "Advanced Statistics",
+  "name_ar": "إحصاء متقدم",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 5,
+  "category": "basic_science",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "EBA2203"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Advanced Statistics — plan semester 5, AI program.",
+  "description_ar": "إحصاء متقدم — الفصل 5 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI3401",
+  "name_en": "Fundamentals of Robotics",
+  "name_ar": "أساسيات الروبوتات",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 5,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "EBA2204"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Fundamentals of Robotics — plan semester 5, AI program.",
+  "description_ar": "أساسيات الروبوتات — الفصل 5 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS3203",
+  "name_en": "Operating Systems",
+  "name_ar": "نظم التشغيل",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 5,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS2103",
+   "CCS2401"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Operating Systems — plan semester 5, AI program.",
+  "description_ar": "نظم التشغيل — الفصل 5 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI3002",
+  "name_en": "Mathematical Foundations for AI",
+  "name_ar": "الأسس الرياضية للذكاء الاصطناعي",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 5,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "EBA2203",
+   "EBA2204"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Mathematical Foundations for AI — plan semester 5, AI program.",
+  "description_ar": "الأسس الرياضية للذكاء الاصطناعي — الفصل 5 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI3101",
+  "name_en": "Introduction To Artificial Intelligence",
+  "name_ar": "مقدمة في الذكاء الاصطناعي",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 5,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS1001",
+   "CCS2401"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Introduction To Artificial Intelligence — plan semester 5, AI program.",
+  "description_ar": "مقدمة في الذكاء الاصطناعي — الفصل 5 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3411",
+  "name_en": "Professional Training in Cloud Computing I",
+  "name_ar": "تدريب مهني في الحوسبة السحابية 1",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Cloud Computing I — plan semester 6, AI program.",
+  "description_ar": "تدريب مهني في الحوسبة السحابية 1 — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3801",
+  "name_en": "Professional Training in Multimedia I",
+  "name_ar": "تدريب مهني في الوسائط المتعددة 1",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Multimedia I — plan semester 6, AI program.",
+  "description_ar": "تدريب مهني في الوسائط المتعددة 1 — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3501",
+  "name_en": "Professional Training in Cybersecurity I",
+  "name_ar": "تدريب مهني في الأمن السيبراني 1",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Cybersecurity I — plan semester 6, AI program.",
+  "description_ar": "تدريب مهني في الأمن السيبراني 1 — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3601",
+  "name_en": "Professional Training in AI I",
+  "name_ar": "تدريب مهني في الذكاء الاصطناعي 1",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in AI I — plan semester 6, AI program.",
+  "description_ar": "تدريب مهني في الذكاء الاصطناعي 1 — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3901",
+  "name_en": "Professional Training in Data Science I",
+  "name_ar": "تدريب مهني في علم البيانات 1",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Data Science I — plan semester 6, AI program.",
+  "description_ar": "تدريب مهني في علم البيانات 1 — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3721",
+  "name_en": "Professional Training in GIS I",
+  "name_ar": "تدريب مهني في نظم المعلومات الجغرافية 1",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in GIS I — plan semester 6, AI program.",
+  "description_ar": "تدريب مهني في نظم المعلومات الجغرافية 1 — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3301",
+  "name_en": "Professional Training in Networking I",
+  "name_ar": "تدريب مهني في الشبكات 1",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Networking I — plan semester 6, AI program.",
+  "description_ar": "تدريب مهني في الشبكات 1 — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3211",
+  "name_en": "Professional Training in Programming I",
+  "name_ar": "تدريب مهني في البرمجة 1",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Programming I — plan semester 6, AI program.",
+  "description_ar": "تدريب مهني في البرمجة 1 — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3401",
+  "name_en": "Professional Training in Operating Systems I",
+  "name_ar": "تدريب مهني في نظم التشغيل 1",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Operating Systems I — plan semester 6, AI program.",
+  "description_ar": "تدريب مهني في نظم التشغيل 1 — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3711",
+  "name_en": "Professional Training in ERP I",
+  "name_ar": "تدريب مهني في تخطيط موارد المؤسسات 1",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in ERP I — plan semester 6, AI program.",
+  "description_ar": "تدريب مهني في تخطيط موارد المؤسسات 1 — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3701",
+  "name_en": "Professional Training in Database I",
+  "name_ar": "تدريب مهني في قواعد البيانات 1",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Database I — plan semester 6, AI program.",
+  "description_ar": "تدريب مهني في قواعد البيانات 1 — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT3101",
+  "name_en": "Professional Training in Software Testing I",
+  "name_ar": "تدريب مهني في اختبار البرمجيات 1",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Software Testing I — plan semester 6, AI program.",
+  "description_ar": "تدريب مهني في اختبار البرمجيات 1 — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI3103",
+  "name_en": "Deep Learning",
+  "name_ar": "التعلم العميق",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3101"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Deep Learning — plan semester 6, AI program.",
+  "description_ar": "التعلم العميق — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI3105",
+  "name_en": "Advanced Artificial Intelligence",
+  "name_ar": "ذكاء اصطناعي متقدم",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3101"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Advanced Artificial Intelligence — plan semester 6, AI program.",
+  "description_ar": "ذكاء اصطناعي متقدم — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS3403",
+  "name_en": "Computing Algorithms",
+  "name_ar": "خوارزميات الحوسبة",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS2401"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Computing Algorithms — plan semester 6, AI program.",
+  "description_ar": "خوارزميات الحوسبة — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI3701",
+  "name_en": "Introduction To Data Analytics",
+  "name_ar": "مقدمة في تحليل البيانات",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CIS2101",
+   "EBA2203"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Introduction To Data Analytics — plan semester 6, AI program.",
+  "description_ar": "مقدمة في تحليل البيانات — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS4004",
+  "name_en": "Optimization Techniques",
+  "name_ar": "تقنيات الأمثلية",
+  "credits": null,
+  "level": 3,
+  "plan_semester": 6,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "EBA2204",
+   "CCS1302"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Optimization Techniques — plan semester 6, AI program.",
+  "description_ar": "تقنيات الأمثلية — الفصل 6 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4722",
+  "name_en": "Professional Training in GIS II",
+  "name_ar": "تدريب مهني في نظم المعلومات الجغرافية 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in GIS II — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في نظم المعلومات الجغرافية 2 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4412",
+  "name_en": "Professional Training in Cloud Computing II",
+  "name_ar": "تدريب مهني في الحوسبة السحابية 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Cloud Computing II — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في الحوسبة السحابية 2 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4212",
+  "name_en": "Professional Training in Programming II",
+  "name_ar": "تدريب مهني في البرمجة 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Programming II — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في البرمجة 2 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4402",
+  "name_en": "Professional Training in Operating Systems II",
+  "name_ar": "تدريب مهني في نظم التشغيل 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Operating Systems II — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في نظم التشغيل 2 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4902",
+  "name_en": "Professional Training in Data Science II",
+  "name_ar": "تدريب مهني في علم البيانات 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Data Science II — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في علم البيانات 2 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4901",
+  "name_en": "Project I",
+  "name_ar": "مشروع التخرج 1",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 96,
+  "description_en": "Project I — plan semester 7, AI program.",
+  "description_ar": "مشروع التخرج 1 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4102",
+  "name_en": "Professional Training in Software Testing II",
+  "name_ar": "تدريب مهني في اختبار البرمجيات 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Software Testing II — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في اختبار البرمجيات 2 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4502",
+  "name_en": "Professional Training in Cybersecurity II",
+  "name_ar": "تدريب مهني في الأمن السيبراني 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Cybersecurity II — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في الأمن السيبراني 2 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4702",
+  "name_en": "Professional Training in Database II",
+  "name_ar": "تدريب مهني في قواعد البيانات 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Database II — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في قواعد البيانات 2 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4302",
+  "name_en": "Professional Training in Networking II",
+  "name_ar": "تدريب مهني في الشبكات 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Networking II — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في الشبكات 2 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4712",
+  "name_en": "Professional Training in ERP II",
+  "name_ar": "تدريب مهني في تخطيط موارد المؤسسات 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in ERP II — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في تخطيط موارد المؤسسات 2 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4802",
+  "name_en": "Professional Training in Multimedia II",
+  "name_ar": "تدريب مهني في الوسائط المتعددة 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Multimedia II — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في الوسائط المتعددة 2 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4723",
+  "name_en": "Professional Training in GIS III",
+  "name_ar": "تدريب مهني في نظم المعلومات الجغرافية 3",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in GIS III — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في نظم المعلومات الجغرافية 3 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4602",
+  "name_en": "Professional Training in AI II",
+  "name_ar": "تدريب مهني في الذكاء الاصطناعي 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in AI II — plan semester 7, AI program.",
+  "description_ar": "تدريب مهني في الذكاء الاصطناعي 2 — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4201",
+  "name_en": "Natural Language Processing",
+  "name_ar": "معالجة اللغات الطبيعية",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3103"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Natural Language Processing — plan semester 7, AI program.",
+  "description_ar": "معالجة اللغات الطبيعية — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4602",
+  "name_en": "AI Ethics and Society",
+  "name_ar": "أخلاقيات الذكاء الاصطناعي والمجتمع",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3101"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "AI Ethics and Society — plan semester 7, AI program.",
+  "description_ar": "أخلاقيات الذكاء الاصطناعي والمجتمع — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4107",
+  "name_en": "Reinforcement Learning and Decision Making",
+  "name_ar": "التعلم المعزز واتخاذ القرار",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3103"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Reinforcement Learning and Decision Making — plan semester 7, AI program.",
+  "description_ar": "التعلم المعزز واتخاذ القرار — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS4210",
+  "name_en": "High Performance Computing",
+  "name_ar": "الحوسبة عالية الأداء",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS3203"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "High Performance Computing — plan semester 7, AI program.",
+  "description_ar": "الحوسبة عالية الأداء — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4703",
+  "name_en": "Evolutionary Algorithms and Swarm Intelligence",
+  "name_ar": "الخوارزميات التطورية وذكاء السرب",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3101"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Evolutionary Algorithms and Swarm Intelligence — plan semester 7, AI program.",
+  "description_ar": "الخوارزميات التطورية وذكاء السرب — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4106",
+  "name_en": "Explainable AI (XAI)",
+  "name_ar": "الذكاء الاصطناعي القابل للتفسير",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3101"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Explainable AI (XAI) — plan semester 7, AI program.",
+  "description_ar": "الذكاء الاصطناعي القابل للتفسير — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4202",
+  "name_en": "Natural Language Generation (NLG)",
+  "name_ar": "توليد اللغات الطبيعية",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI4201"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Natural Language Generation (NLG) — plan semester 7, AI program.",
+  "description_ar": "توليد اللغات الطبيعية — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4108",
+  "name_en": "Generative Models and Adversarial Networks",
+  "name_ar": "النماذج التوليدية والشبكات التنافسية",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3103"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Generative Models and Adversarial Networks — plan semester 7, AI program.",
+  "description_ar": "النماذج التوليدية والشبكات التنافسية — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4109",
+  "name_en": "Federated Learning",
+  "name_ar": "التعلم الاتحادي",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3101"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Federated Learning — plan semester 7, AI program.",
+  "description_ar": "التعلم الاتحادي — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4702",
+  "name_en": "IOT and AI Integration",
+  "name_ar": "تكامل إنترنت الأشياء والذكاء الاصطناعي",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3101",
+   "CCS2201"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "IOT and AI Integration — plan semester 7, AI program.",
+  "description_ar": "تكامل إنترنت الأشياء والذكاء الاصطناعي — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS4505",
+  "name_en": "Digital Image Processing",
+  "name_ar": "معالجة الصور الرقمية",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS2401",
+   "EBA2204"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Digital Image Processing — plan semester 7, AI program.",
+  "description_ar": "معالجة الصور الرقمية — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCY4303",
+  "name_en": "AI in Cybersecurity",
+  "name_ar": "الذكاء الاصطناعي في الأمن السيبراني",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCY2001",
+   "CAI3101"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "AI in Cybersecurity — plan semester 7, AI program.",
+  "description_ar": "الذكاء الاصطناعي في الأمن السيبراني — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4501",
+  "name_en": "Human-robot Interaction",
+  "name_ar": "التفاعل بين الإنسان والروبوت",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3101",
+   "CAI3401"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Human-robot Interaction — plan semester 7, AI program.",
+  "description_ar": "التفاعل بين الإنسان والروبوت — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4406",
+  "name_en": "Game Theory and AI",
+  "name_ar": "نظرية الألعاب والذكاء الاصطناعي",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3101",
+   "EBA1204"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Game Theory and AI — plan semester 7, AI program.",
+  "description_ar": "نظرية الألعاب والذكاء الاصطناعي — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4704",
+  "name_en": "AI in Bioinformatics",
+  "name_ar": "الذكاء الاصطناعي في المعلوماتية الحيوية",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3101",
+   "EBA2203"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "AI in Bioinformatics — plan semester 7, AI program.",
+  "description_ar": "الذكاء الاصطناعي في المعلوماتية الحيوية — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4701",
+  "name_en": "AI in Healthcare",
+  "name_ar": "الذكاء الاصطناعي في الرعاية الصحية",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3101",
+   "EBA2203"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "AI in Healthcare — plan semester 7, AI program.",
+  "description_ar": "الذكاء الاصطناعي في الرعاية الصحية — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIS4103",
+  "name_en": "Big Data Analytics",
+  "name_ar": "تحليل البيانات الضخمة",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 7,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "EBA2203",
+   "CAI3101"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Big Data Analytics — plan semester 7, AI program.",
+  "description_ar": "تحليل البيانات الضخمة — الفصل 7 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4703",
+  "name_en": "Professional Training in Database III",
+  "name_ar": "تدريب مهني في قواعد البيانات 3",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Database III — plan semester 8, AI program.",
+  "description_ar": "تدريب مهني في قواعد البيانات 3 — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4000",
+  "name_en": "Practical Training",
+  "name_ar": "التدريب العملي",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 68,
+  "description_en": "Practical Training — plan semester 8, AI program.",
+  "description_ar": "التدريب العملي — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4713",
+  "name_en": "Professional Training in ERP III",
+  "name_ar": "تدريب مهني في تخطيط موارد المؤسسات 3",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in ERP III — plan semester 8, AI program.",
+  "description_ar": "تدريب مهني في تخطيط موارد المؤسسات 3 — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4603",
+  "name_en": "Professional Training in AI III",
+  "name_ar": "تدريب مهني في الذكاء الاصطناعي 3",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in AI III — plan semester 8, AI program.",
+  "description_ar": "تدريب مهني في الذكاء الاصطناعي 3 — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4503",
+  "name_en": "Professional Training in Cybersecurity III",
+  "name_ar": "تدريب مهني في الأمن السيبراني 3",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Cybersecurity III — plan semester 8, AI program.",
+  "description_ar": "تدريب مهني في الأمن السيبراني 3 — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4303",
+  "name_en": "Professional Training in Networking III",
+  "name_ar": "تدريب مهني في الشبكات 3",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Networking III — plan semester 8, AI program.",
+  "description_ar": "تدريب مهني في الشبكات 3 — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4903",
+  "name_en": "Professional Training in Data Science III",
+  "name_ar": "تدريب مهني في علم البيانات 3",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Data Science III — plan semester 8, AI program.",
+  "description_ar": "تدريب مهني في علم البيانات 3 — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4103",
+  "name_en": "Professional Training in Software Testing III",
+  "name_ar": "تدريب مهني في اختبار البرمجيات 3",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Software Testing III — plan semester 8, AI program.",
+  "description_ar": "تدريب مهني في اختبار البرمجيات 3 — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4213",
+  "name_en": "Professional Training in Programming III",
+  "name_ar": "تدريب مهني في البرمجة 3",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Programming III — plan semester 8, AI program.",
+  "description_ar": "تدريب مهني في البرمجة 3 — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4403",
+  "name_en": "Professional Training in Operating Systems III",
+  "name_ar": "تدريب مهني في نظم التشغيل 3",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Operating Systems III — plan semester 8, AI program.",
+  "description_ar": "تدريب مهني في نظم التشغيل 3 — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4803",
+  "name_en": "Professional Training in Multimedia III",
+  "name_ar": "تدريب مهني في الوسائط المتعددة 3",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Multimedia III — plan semester 8, AI program.",
+  "description_ar": "تدريب مهني في الوسائط المتعددة 3 — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CIT4413",
+  "name_en": "Professional Training in Cloud Computing III",
+  "name_ar": "تدريب مهني في الحوسبة السحابية 3",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "professional_training",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [],
+  "min_credit_hours": 0,
+  "description_en": "Professional Training in Cloud Computing III — plan semester 8, AI program.",
+  "description_ar": "تدريب مهني في الحوسبة السحابية 3 — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4902",
+  "name_en": "Project II",
+  "name_ar": "مشروع التخرج 2",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI4901"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Project II — plan semester 8, AI program.",
+  "description_ar": "مشروع التخرج 2 — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CCS4204",
+  "name_en": "Computer System Security",
+  "name_ar": "أمن نظم الحاسب",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "computing",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CCS3203",
+   "CCY2001"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Computer System Security — plan semester 8, AI program.",
+  "description_ar": "أمن نظم الحاسب — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ },
+ {
+  "code": "CAI4301",
+  "name_en": "Computer Vision",
+  "name_ar": "الرؤية بالحاسب",
+  "credits": null,
+  "level": 4,
+  "plan_semester": 8,
+  "category": "ai",
+  "programs": [
+   "AI"
+  ],
+  "prerequisites": [
+   "CAI3103",
+   "CCS4505"
+  ],
+  "min_credit_hours": 0,
+  "description_en": "Computer Vision — plan semester 8, AI program.",
+  "description_ar": "الرؤية بالحاسب — الفصل 8 في الخطة، برنامج الذكاء الاصطناعي."
+ }
+]

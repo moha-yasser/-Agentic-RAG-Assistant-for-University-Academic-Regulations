@@ -1,0 +1,11 @@
+[
+  {
+    "code": "AI",
+    "name_en": "Artificial Intelligence",
+    "name_ar": "الذكاء الاصطناعي",
+    "aliases": ["ai", "artificial intelligence", "الذكاء الاصطناعي", "ذكاء اصطناعي", "ذكاء"],
+    "college": "College of Computing and Information Technology — Cairo",
+    "focus_en": "Machine learning, deep learning, NLP, computer vision, robotics and AI applications; 8-semester study plan with professional-training tracks.",
+    "focus_ar": "تعلم الآلة والتعلم العميق ومعالجة اللغات الطبيعية والرؤية بالحاسب والروبوتات وتطبيقات الذكاء الاصطناعي؛ خطة دراسية من 8 فصول مع مسارات تدريب مهني."
+  }
+]

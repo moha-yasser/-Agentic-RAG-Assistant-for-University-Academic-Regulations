@@ -1,0 +1,113 @@
+code,title,plan_semester,prerequisites
+UNR1404,french language,1,None
+UNR1601,climate change and water management,1,None
+UNR2505,introduction to cinematography,1,None
+UNR2603,environmental sciences & technology,1,None
+UNR1402,arabic language,1,None
+UNR2604,safety and risk assessment,1,None
+UNR1502,history of egyptian art,1,None
+CCS1101,introduction to computing,1,None
+CIS1000,introduction to information systems,1,None
+UNR1501,art appreciation,1,None
+UNR2504,introduction to photography,1,None
+UNR1503,music and civilization,1,None
+GLA0001,remedial english,1,None
+UNR1103,ict skills,1,None
+UNR1602,sustainable development,1,None
+EBA1203,calculus  i,1,None
+UNR1102,creativity and innovation,1,None
+UNR1302,fundamentals of business,1,None
+UNR1405,german language,1,None
+UNR1406,spanish language,1,None
+EBA1110,physics,1,None
+UNR1403,academic english,1,GLA0001
+EBA1300,biochemistry,2,None
+CNC1401,entrepreneurship skills,2,None
+EBA1107,quantum physics,2,EBA1110
+EBA1204,calculus  ii,2,EBA1203
+UNR2101,communication and presentation skills,2,UNR1403
+CCS1001,discrete structures,2,CCS1101
+CCS1302,problem solving and programming,2,CCS1101
+EBA1106,advanced physics,2,EBA1110
+UNR1407,academic writing,2,UNR1403
+CCS2201,introduction to networks,3,CCS1302
+CCS2303,object-oriented programming,3,CCS1302
+CCS2102,digital logic design,3,CCS1101
+CIS2101,database systems,3,CCS1302
+EBA2204,linear algebra,3,EBA1204
+EBA2203,probability & statistics,3,EBA1204|
+CCS2103,introduction to computer architecture,4,CCS2102
+CCY2001,introduction to cybersecurity,4,CCS2201
+CCS2401,data structures and algorithms,4,CCS2303
+CCS2304,advanced programming applications,4,CCS2303
+CCS2305,web programming,4,CIS2101
+CSE2001,introduction to software engineering,4,CIS1000 & CCS2303
+CIT3200,prof. training in mobile app programming,5,None
+EBA3201,advanced statistics,5,EBA2203
+CAI3401,fundamentals of robotics,5,EBA2204
+CCS3203,operating systems,5,CCS2103 & CCS2401
+CAI3002,mathematical foundations for al,5,EBA2203 & EBA2204
+CAI3101,introduction to artificial intelligence,5,CCS1001 & CCS2401
+CIT3411,professional training in cloud comp. i,6,None
+CIT3801,professional training in multimedia i,6,None
+CIT3501,professional training in cybersecurity i,6,None
+CIT3601,professional training in ai i,6,None
+CIT3901,professional training in data science i,6,None
+CIT3721,professional training in gis i,6,None
+CIT3301,professional training in networking i,6,None
+CIT3211,professional training in programming i,6,None
+CIT3401,professional training in op. sys. i,6,None
+CIT3711,professional training in erp i,6,None
+CIT3701,professional training in database i,6,None
+CIT3101,professional training in soft. test. i,6,None
+CAI3103,deep learning,6,CAI3101
+CAI3105,advanced artificial intelligence,6,CAI3101
+CCS3403,computing algorithms,6,CCS2401
+CAI3701,introduction to data analytics,6,CIS2101 & EBA2203
+CCS4004,optimization techniques,6,EBA2204 & CCS1302
+CIT4722,professional training in gis ii,7,None
+CIT4412,professional training in cloud comp. ii,7,None
+CIT4212,professional training in programming ii,7,None
+CIT4402,professional training in op. sys. ii,7,None
+CIT4902,professional training in data science ii,7,None
+CAI4901,project i,7,None
+CIT4102,professional training in soft. test. ii,7,None
+CIT4502,professional tr. in cybersecurity ii,7,None
+CIT4702,professional training in database ii,7,None
+CIT4302,professional training in networking ii,7,None
+CIT4712,professional training in erp ii,7,None
+CIT4802,professional training in multimedia ii,7,None
+CIT4723,professional training in gis iii,7,None
+CIT4602,professional training in ai ii,7,None
+CAI4201,natural language processing,7,CAI3103
+CAI4602,ai ethics and society,7,CAI3101
+CAI4107,reinforcement learning and decision maki,7,CAI3103
+CCS4210,high performance computing,7,CCS3203
+CAI4703,evolutionary algorithms and swarm intell,7,CAI3101
+CAI4106,explainable ai (xai),7,CAI3101
+CAI4202,natural language generation (nlg),7,CAI4201
+CAI4108,generative models and adversarial networ,7,CAI3103
+CAI4109,federated learning,7,CAI3101
+CAI4702,iot and ai integration,7,CAI3101 & CCS2201
+CCS4505,digital image processing,7,CCS2401 & EBA2204
+CCY4303,ai in cybersecurity,7,CCY2001 & CAI3101
+CAI4501,human-robot interaction,7,CAI3101 & CAI3401
+CAI4406,game theory and ai,7,CAI3101 & EBA1204
+CAI4704,ai in bioinformatics,7,CAI3101 & EBA2203
+CAI4701,ai in healthcare,7,CAI3101 & EBA2203
+CIS4103,big data analytics,7,EBA2203 & CAI3101
+CIT4703,professional training in database iii,8,None
+CIT4000,practical training,8,None
+CIT4713,professional training in erp iii,8,None
+CIT4603,professional training in ai iii,8,None
+CIT4503,professional tr. in cybersecurity iii,8,None
+CIT4303,professional training in networking iii,8,None
+CIT4903,professional training in data scienceiii,8,None
+CIT4103,professional training in soft. test. iii,8,None
+CIT4213,professional training in programming iii,8,None
+CIT4403,professional training in op. sys. iii,8,None
+CIT4803,professional training in multimedia iii,8,None
+CIT4413,professional training in cloud comp. iii,8,None
+CAI4902,project ii,8,CAI4901
+CCS4204,computer system security,8,CCS3203 & CCY2001
+CAI4301,computer vision,8,CAI3103 & CCS4505
