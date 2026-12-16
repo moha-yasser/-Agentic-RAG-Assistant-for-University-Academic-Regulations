@@ -1,0 +1,35 @@
+[
+  {
+    "code": "CS",
+    "name_en": "Computer Science",
+    "name_ar": "علوم الحاسب",
+    "aliases": ["cs", "computer science", "علوم الحاسب", "علوم حاسب", "كمبيوتر ساينس"],
+    "total_credit_hours": 136,
+    "min_cgpa": 2.0,
+    "admission": "After 60 credit hours, by preference and CGPA.",
+    "focus_en": "Algorithms, systems software, networks, compilers and distributed systems.",
+    "focus_ar": "الخوارزميات وبرمجيات النظم والشبكات والمترجمات والنظم الموزعة."
+  },
+  {
+    "code": "AI",
+    "name_en": "Artificial Intelligence",
+    "name_ar": "الذكاء الاصطناعي",
+    "aliases": ["ai", "artificial intelligence", "الذكاء الاصطناعي", "ذكاء اصطناعي", "ذكاء"],
+    "total_credit_hours": 136,
+    "min_cgpa": 2.0,
+    "admission": "After 60 credit hours, CGPA >= 2.5 and passing MTH201.",
+    "focus_en": "Machine learning, deep learning, NLP, computer vision and intelligent agents.",
+    "focus_ar": "تعلم الآلة والتعلم العميق ومعالجة اللغات الطبيعية والرؤية بالحاسب والوكلاء الأذكياء."
+  },
+  {
+    "code": "IS",
+    "name_en": "Information Systems",
+    "name_ar": "نظم المعلومات",
+    "aliases": ["is", "information systems", "نظم المعلومات", "نظم معلومات", "انفورميشن سيستمز"],
+    "total_credit_hours": 136,
+    "min_cgpa": 2.0,
+    "admission": "After 60 credit hours, by preference and CGPA.",
+    "focus_en": "Databases, systems analysis, data mining, business intelligence and security.",
+    "focus_ar": "قواعد البيانات وتحليل النظم والتنقيب في البيانات وذكاء الأعمال والأمن."
+  }
+]

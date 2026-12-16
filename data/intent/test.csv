@@ -1,0 +1,38 @@
+text,label
+"Is there a limit on how many hours I can take in summer?",regulation
+"لو المعدل بتاعي نزل تحت 2 ايه اللي هيحصل؟",regulation
+"what happens if I miss the final exam with a medical excuse?",regulation
+"ازاي بيتحسب الـ GPA لو عدت مادة؟",regulation
+"How many times can I postpone my enrollment?",regulation
+"شروط مرتبة الشرف ايه؟",regulation
+"what is the course description of Deep Learning?",regulation
+"مادة معالجة اللغات الطبيعية بتدرس ايه؟",regulation
+"el training el meydany kam asbo3?",regulation
+"How many students per graduation project team?",regulation
+"ايه الفرق بين متطلبات الجامعة ومتطلبات الكلية؟",regulation
+"Can transferred courses count in my GPA?",regulation
+"لو اتمسكت بغش ايه العقوبة؟",regulation
+"what's the prerequisite chain for Computer Vision?",regulation
+"I finished Data Structures and Discrete Structures, am I allowed to take Introduction to AI?",eligibility
+"ينفع انزل مادة الرؤية بالحاسب وانا لسه مخلصتش الاحتمالات؟",eligibility
+"am I able to register CAI4901 now?",eligibility
+"a2dar a5od CAI3103 el term el gay?",eligibility
+"هل مسموح لي اسجل نظم التشغيل؟",eligibility
+"Given my courses, can I sign up for Computer System Security?",eligibility
+"عايز اعرف لو اقدر اسجل CCS3403 ولا لأ",eligibility
+"can i take NLP if i passed CAI3101?",eligibility
+"Please prepare an email to my advisor asking to exceed the credit limit.",advisor_email
+"عايزك تكتب للمرشد بتاعي إني عايز استثناء من متطلب سابق",advisor_email
+"write my advisor a message requesting late withdrawal",advisor_email
+"ektebly resala lel morshed 3ashan a2adem iltemas",advisor_email
+"صيغ رسالة للمرشد عن تأجيل الامتحان",advisor_email
+"hey there!",general
+"تمام شكرا جزيلا",general
+"what languages do you understand?",general
+"عندك نصايح للمذاكرة قبل الميدترم؟",general
+"good evening, how are you?",general
+"Which football team is the best in Egypt?",out_of_scope
+"اعملي خطة دايت",out_of_scope
+"how do I install Windows 11?",out_of_scope
+"what's the exchange rate of the euro?",out_of_scope
+"احكيلي قصة قبل النوم",out_of_scope
