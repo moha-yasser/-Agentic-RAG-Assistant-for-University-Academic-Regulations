@@ -189,9 +189,9 @@ The course requires every member to commit their own work. Suggested ownership s
 
 | Member | Area | Main files |
 |---|---|---|
-| Member 1 | Data collection & ingestion | `data/`, `src/arag/ingestion/`, `src/arag/text.py` |
-| Member 2 | Graph, routing, self-correction | `src/arag/graph/`, `src/arag/prompts.py`, `src/arag/retrieval.py` |
-| Member 3 | Tools, HITL, UI | `src/arag/tools/`, `src/arag/agent.py`, `src/arag/ui/`, `src/arag/cli.py` |
-| Member 4 | PEFT router & evaluation | `src/arag/router/`, `data/intent/`, `eval/`, `tests/` |
+|  | Data collection & ingestion | `data/`, `src/arag/ingestion/`, `src/arag/text.py` |
+| | Graph, routing, self-correction | `src/arag/graph/`, `src/arag/prompts.py`, `src/arag/retrieval.py` |
+|  | Tools, HITL, UI | `src/arag/tools/`, `src/arag/agent.py`, `src/arag/ui/`, `src/arag/cli.py` |
+|  | PEFT router & evaluation | `src/arag/router/`, `data/intent/`, `eval/`, `tests/` |
 
 See [docs/report.md](docs/report.md) for the technical report draft.
