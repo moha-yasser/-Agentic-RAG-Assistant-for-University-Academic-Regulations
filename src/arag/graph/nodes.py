@@ -72,7 +72,8 @@ class RelevantChunks(BaseModel):
 def grade_documents(state):
     t0 = time.perf_counter()
     chunks = "\n\n".join(f"[{d['doc_id']}] {d['content'][:900]}" for d in state["documents"])
-    out = structured(RelevantChunks).invoke(prompts.GRADE_DOCUMENTS.format(question=state["question"], chunks=chunks))
+    out = structured(RelevantChunks).invoke(
+        prompts.GRADE_DOCUMENTS.format(question=state["question"], chunks=chunks))
     retrieved = [d["doc_id"] for d in state["documents"]]
     keep = [i for i in retrieved if i in set(out.relevant_ids)]  # drop hallucinated ids, keep rank order
     return {"relevant_ids": keep, "grade": {"docs_relevant": bool(keep), "interpretation": out.interpretation},
