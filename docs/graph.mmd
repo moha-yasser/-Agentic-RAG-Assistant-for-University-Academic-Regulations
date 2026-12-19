@@ -1,0 +1,58 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	start(start)
+	classify(classify)
+	retrieve(retrieve)
+	grade_documents(grade_documents)
+	rewrite_query(rewrite_query)
+	generate(generate)
+	grade_answer(grade_answer)
+	resolve_slots(resolve_slots)
+	clarify(clarify)
+	check_prerequisites(check_prerequisites)
+	explain_eligibility(explain_eligibility)
+	draft_email(draft_email)
+	human_review(human_review)
+	send_email(send_email)
+	email_cancelled(email_cancelled)
+	direct_answer(direct_answer)
+	out_of_scope(out_of_scope)
+	finalize(finalize)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> start;
+	check_prerequisites --> explain_eligibility;
+	clarify --> resolve_slots;
+	classify -.-> direct_answer;
+	classify -.-> out_of_scope;
+	classify -.-> resolve_slots;
+	classify -.-> retrieve;
+	direct_answer --> finalize;
+	draft_email --> human_review;
+	email_cancelled --> finalize;
+	explain_eligibility --> finalize;
+	generate --> grade_answer;
+	grade_answer -.-> finalize;
+	grade_answer -.-> rewrite_query;
+	grade_documents -.-> generate;
+	grade_documents -.-> rewrite_query;
+	human_review -.-> draft_email;
+	human_review -.-> email_cancelled;
+	human_review -.-> send_email;
+	out_of_scope --> finalize;
+	resolve_slots -.-> check_prerequisites;
+	resolve_slots -.-> clarify;
+	resolve_slots -.-> draft_email;
+	resolve_slots -.-> finalize;
+	retrieve --> grade_documents;
+	rewrite_query --> retrieve;
+	send_email --> finalize;
+	start --> classify;
+	finalize --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

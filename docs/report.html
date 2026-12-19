@@ -1,0 +1,564 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><style>
+@page { size: A4; margin: 18mm 16mm; }
+body { font-family: 'Segoe UI', 'Arial', sans-serif; font-size: 10.5pt; line-height: 1.45; color: #1d1d1f; }
+h1 { font-size: 21pt; color: #12355b; border-bottom: 3px solid #12355b; padding-bottom: 6px; }
+h2 { font-size: 15pt; color: #12355b; margin-top: 22px; border-bottom: 1px solid #c9d3df; padding-bottom: 3px; page-break-after: avoid; }
+h3 { font-size: 12pt; color: #24507f; page-break-after: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 9pt; page-break-inside: avoid; }
+th { background: #12355b; color: #fff; text-align: left; }
+th, td { border: 1px solid #c9d3df; padding: 4px 6px; vertical-align: top; }
+tr:nth-child(even) td { background: #f3f6fa; }
+code { font-family: Consolas, monospace; font-size: 9pt; background: #eef1f5; padding: 0 3px; border-radius: 3px; }
+blockquote { border-left: 4px solid #24507f; margin: 8px 0; padding: 4px 12px; background: #f3f6fa; color: #444; }
+img { max-width: 100%; max-height: 120mm; display: block; margin: 10px auto; border: 1px solid #ddd; page-break-inside: avoid; }
+hr { border: none; }
+p, li { unicode-bidi: plaintext; }
+</style></head><body><h1>Technical Report — Agentic RAG Assistant for University Academic Regulations</h1>
+<blockquote>
+<p>Evaluation numbers marked <strong>(measured)</strong> come from <code>eval/results/</code> (run on 12 Dec 2026) on the real AI-program
+course catalog (112 courses) with the synthetic sample bylaw text.</p>
+</blockquote>
+<hr />
+<h2>1. Title Page &amp; Team Contribution Matrix</h2>
+<p><strong>Project:</strong> Academic Regulations Assistant — Agentic RAG with LangChain &amp; LangGraph<br />
+<strong>Course:</strong> ________________ · <strong>Instructor:</strong> ________________ · <strong>Date:</strong> 13 December 2026<br />
+<strong>Repository:</strong> ________________</p>
+<table>
+<thead>
+<tr>
+<th>Member</th>
+<th>GitHub</th>
+<th>Technical contributions</th>
+<th>Commits / PRs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>________</td>
+<td>________</td>
+<td>Data collection &amp; cleaning, ingestion pipeline, Arabic normalization</td>
+<td>____</td>
+</tr>
+<tr>
+<td>________</td>
+<td>________</td>
+<td>LangGraph state/nodes/edges, routing, self-correction loop, prompts</td>
+<td>____</td>
+</tr>
+<tr>
+<td>________</td>
+<td>________</td>
+<td>Prerequisite tool, HITL (interrupts + checkpointing), Streamlit UI, CLI</td>
+<td>____</td>
+</tr>
+<tr>
+<td>________</td>
+<td>________</td>
+<td>LoRA intent router (PEFT), evaluation framework, tests, report</td>
+<td>____</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>2. Problem Definition &amp; Domain Motivation</h2>
+<p><strong>Problem.</strong> Students repeatedly ask advisors the same questions: <em>How many hours can I register?
+What happens if my GPA drops below 2.0? Can I take Deep Learning next term?</em> The answers are
+spread over a long bylaw, a course catalog and prerequisite tables, and students ask in Egyptian
+Arabic, English and code-switched "Franco" text.</p>
+<p><strong>Target users.</strong> Undergraduate students (primary), academic advisors (reduced load), and
+student-affairs staff.</p>
+<p><strong>Why single-pass RAG is inadequate.</strong>
+1. <em>Heterogeneous questions</em>: "what does the rule say" needs retrieval, but "can <strong>I</strong> register X"
+   is a computation over the student's record and the prerequisite graph — an LLM that only reads
+   retrieved text will guess (and hallucinated prerequisites are harmful).
+2. <em>Vocabulary mismatch</em>: students say "اتحرمت من الامتحان" / "fatny el final", the bylaw says
+   "denied entry to the final exam". A single retrieval pass silently fails.
+3. <em>Missing context</em>: eligibility depends on the program and passed courses that are often not
+   in the question.
+4. <em>Sensitive actions</em>: sending a petition/e-mail to an advisor must not happen without consent.</p>
+<p><strong>How agentic orchestration solves it.</strong> A LangGraph state machine routes each request to the
+right data source (vector store, deterministic tool, or the LLM alone), verifies its own
+retrieval and answers in a bounded feedback loop, and pauses for the human when information is
+missing or an action is sensitive.</p>
+<hr />
+<h2>3. System Architecture &amp; LangGraph Workflow</h2>
+<h3>3.1 Workflow diagram</h3>
+<p><img alt="LangGraph workflow, generated from the compiled graph" src="graph.png" /></p>
+<h3>3.2 State schema</h3>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>messages</code></td>
+<td>Conversation history (<code>add_messages</code> reducer), persisted per <code>thread_id</code></td>
+</tr>
+<tr>
+<td><code>profile</code></td>
+<td>Student program, passed courses, completed hours (filled from UI or by HITL)</td>
+</tr>
+<tr>
+<td><code>question</code>, <code>search_query</code></td>
+<td>Original question and current (possibly rewritten) retrieval query</td>
+</tr>
+<tr>
+<td><code>intent</code>, <code>route_source</code>, <code>route_confidence</code>, <code>complexity</code></td>
+<td>Routing decision and who made it</td>
+</tr>
+<tr>
+<td><code>documents</code>, <code>relevant_ids</code></td>
+<td>Retrieved chunks and the subset the evaluator kept</td>
+</tr>
+<tr>
+<td><code>retries</code>, <code>grade</code></td>
+<td>Self-correction counter and last evaluator verdict</td>
+</tr>
+<tr>
+<td><code>missing_slots</code>, <code>clarifications</code></td>
+<td>What to ask the human, and how many times we asked</td>
+</tr>
+<tr>
+<td><code>target_courses</code>, <code>tool_result</code></td>
+<td>Eligibility tool input/output</td>
+</tr>
+<tr>
+<td><code>email_draft</code>, <code>email_feedback</code>, <code>email_status</code></td>
+<td>E-mail HITL loop</td>
+</tr>
+<tr>
+<td><code>answer</code>, <code>trace</code></td>
+<td>Final answer and the per-turn step log shown in the UI</td>
+</tr>
+</tbody>
+</table>
+<p><code>messages</code> uses the <code>add_messages</code> reducer and is
+persisted per <code>thread_id</code> by the checkpointer; every other field is reset by the <code>start</code> node at
+the beginning of each turn, so a new question never inherits a stale retry counter or documents.</p>
+<h3>3.3 Nodes</h3>
+<table>
+<thead>
+<tr>
+<th>Node</th>
+<th>Type</th>
+<th>Responsibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>classify</code></td>
+<td>router</td>
+<td>LoRA classifier → LLM fallback; complexity heuristic (k = 4 or 7)</td>
+</tr>
+<tr>
+<td><code>retrieve</code></td>
+<td>retrieval</td>
+<td>Chroma similarity search with multilingual-e5 embeddings</td>
+</tr>
+<tr>
+<td><code>grade_documents</code></td>
+<td>evaluator</td>
+<td>LLM grades every chunk; keeps relevant ids (hallucinated ids dropped)</td>
+</tr>
+<tr>
+<td><code>rewrite_query</code></td>
+<td>corrector</td>
+<td>Rewrites the query in formal bilingual bylaw terms; <code>retries += 1</code></td>
+</tr>
+<tr>
+<td><code>generate</code></td>
+<td>generator</td>
+<td>Answers only from kept chunks with <code>[id]</code> citations</td>
+</tr>
+<tr>
+<td><code>grade_answer</code></td>
+<td>evaluator</td>
+<td>Groundedness + answers-the-question verdict</td>
+</tr>
+<tr>
+<td><code>resolve_slots</code></td>
+<td>extractor</td>
+<td>Program/course from text (regex + Arabic-normalized name match, LLM fallback)</td>
+</tr>
+<tr>
+<td><code>clarify</code></td>
+<td><strong>HITL</strong></td>
+<td><code>interrupt()</code> asking for missing program / course / passed courses</td>
+</tr>
+<tr>
+<td><code>check_prerequisites</code></td>
+<td>tool</td>
+<td>Deterministic eligibility check + topologically ordered study path</td>
+</tr>
+<tr>
+<td><code>draft_email</code> / <code>human_review</code></td>
+<td><strong>HITL</strong></td>
+<td>Draft → <code>interrupt()</code> → approve / revise (loop) / reject</td>
+</tr>
+<tr>
+<td><code>send_email</code></td>
+<td>action</td>
+<td>Simulated send (writes to <code>storage/outbox/</code>) only after approval</td>
+</tr>
+<tr>
+<td><code>direct_answer</code>, <code>out_of_scope</code>, <code>finalize</code></td>
+<td>—</td>
+<td>General chat, refusal, final message + low-confidence caveat</td>
+</tr>
+</tbody>
+</table>
+<h3>3.4 Conditional edges and loops</h3>
+<ul>
+<li><code>route_by_intent</code> — 5-way branch after <code>classify</code>.</li>
+<li><code>after_doc_grading</code> — relevant → generate; otherwise rewrite while <code>retries &lt; MAX_RETRIES</code>.</li>
+<li><code>after_answer_grading</code> — grounded &amp; answering → finalize; otherwise rewrite (same counter).</li>
+<li><code>after_slots</code> — missing info → <code>clarify</code> (max 2 times), else tool or e-mail branch.</li>
+<li><code>after_review</code> — approve / revise / reject.
+Both loops are bounded: the retry counter is shared by the two evaluator gates, so the worst case is
+<code>1 + MAX_RETRIES</code> retrievals per question.</li>
+</ul>
+<h3>3.5 HITL interrupt points and checkpointing</h3>
+<p><code>interrupt()</code> serializes the pending question into the checkpoint (SQLite, <code>SqliteSaver</code>) and
+returns control to the UI. The UI resumes with <code>Command(resume=...)</code> on the same <code>thread_id</code>;
+the interrupted node re-runs and receives the human's answer. Because checkpoints are on disk,
+a paused conversation survives an application restart.</p>
+<h3>3.6 Design rationale</h3>
+<ul>
+<li><strong>Article-level chunking.</strong> Bylaw articles are short, self-contained legal units; one chunk per article
+  gives precise citations (<code>[art-11]</code>) and never splits a rule from its exception. <em>Alternative considered:</em>
+  fixed-size chunks with overlap, rejected because they cut rules mid-sentence and blur citations.</li>
+<li><strong>Eligibility is computed, not generated.</strong> A prerequisite check is a graph traversal over structured data;
+  the LLM only explains the verdict. <em>Alternative:</em> LLM tool-calling over retrieved catalog text, rejected
+  because the 9B model invented prerequisites.</li>
+<li><strong>Two evaluator gates.</strong> Retrieval relevance (cheap, catches bad recall) and answer groundedness (catches
+  hallucination) feed the same bounded rewrite loop. <em>Alternative:</em> a single combined grader, which could not
+  tell <em>why</em> an answer failed.</li>
+<li><strong>Hybrid router.</strong> A 0.3 %-parameter LoRA adapter on XLM-R handles code-switched text in milliseconds; the
+  LLM is called only when the classifier is unsure.</li>
+<li><strong>HITL with persistent checkpoints.</strong> <code>SqliteSaver</code> lets a paused conversation survive a restart; nothing
+  leaves the system without explicit approval.</li>
+<li><strong>Courses by name, not by code.</strong> Students remember course <em>names</em>, not catalog codes, so every place a
+  student enters or reads a course uses the name (see 3.8). Codes stay as internal keys only.</li>
+</ul>
+<h3>3.7 PEFT bonus — LoRA intent router</h3>
+<ul>
+<li>Base: <code>xlm-roberta-base</code> (278 M params, 100 languages incl. Arabic).</li>
+<li>LoRA r = 8, α = 16, dropout 0.1 on attention <code>query</code>/<code>value</code>; classifier head trained.</li>
+<li>Trainable parameters: <strong>889 K / 279 M = 0.32 %</strong> (measured) — adapter file 3.4 MB; training 22 s on an RTX 4060 (15 epochs, best val macro-F1 0.916).</li>
+<li>Data: template-generated AR/EN/Franco set (346 unique examples, 85/15 train/val split), class-weighted loss for imbalance;
+  evaluated on a <strong>separately hand-written</strong> test set (37 queries) to avoid template leakage.</li>
+<li>Hybrid policy: if softmax confidence &lt; 0.80 the LLM decides.</li>
+</ul>
+<h3>3.8 Course names instead of codes</h3>
+<p>Students do not memorize codes such as <code>CAI3101</code>; they know "Introduction to Artificial Intelligence /
+مقدمة في الذكاء الاصطناعي". The system therefore works with names at every touch point:</p>
+<ul>
+<li><strong>Input.</strong> The "Passed courses" list in the sidebar and the course pickers in the clarification form show
+  each course as <em>English name / Arabic name</em>, sorted by name. Codes are kept only as hidden values.
+  Typed text also works: <code>resolve_courses()</code> matches English or Arabic names (Arabic-normalized,
+  longest name first, so "Advanced Databases" wins over "Databases").</li>
+<li><strong>Output.</strong> The prerequisite tool returns <code>missing_prerequisite_names</code> and <code>study_path_names</code> next to
+  the codes, its reasons use names, and the answer prompt instructs the model to refer to courses by
+  name (Arabic name in Arabic answers, English name in English answers).</li>
+<li><strong>Check.</strong> A unit test asserts that the tool's reasons contain names and no codes. Example answer to
+  "ينفع اسجل التعلم العميق؟": <em>you cannot register Deep Learning yet; first take Discrete Structures,
+  Object-oriented Programming, Data Structures and Algorithms, then Introduction to Artificial Intelligence</em>,
+  with no course code in the reply.</li>
+</ul>
+<hr />
+<h2>4. Technical Challenges and Solutions</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Challenge</th>
+<th>Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Qwen 3.5 "thinking" mode made every LLM call 5–10 s (≈170 reasoning tokens for a one-word answer)</td>
+<td><code>reasoning_effort="none"</code> through LM Studio's OpenAI API (measured: 8.0 s → 0.5 s); configurable via <code>.env</code></td>
+</tr>
+<tr>
+<td>2</td>
+<td>Unreliable JSON from a 9B model for graders/routers</td>
+<td>LM Studio JSON-schema constrained decoding (<code>with_structured_output(method="json_schema")</code>) with Pydantic schemas</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Arabic/English/Franco retrieval with an English-centric embedder (nomic)</td>
+<td>Switched to <code>multilingual-e5-base</code> with <code>query:</code>/<code>passage:</code> prefixes; bilingual article text; bilingual query rewrite</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Arabic spelling variants (أ/ا/إ, ة/ه, ى/ي, tatweel, diacritics) broke course-name matching</td>
+<td><code>normalize_ar()</code> used for matching only (display text untouched)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>"is" (English word) matched the IS program</td>
+<td>Program codes matched only as standalone upper-case tokens; aliases &gt; 3 chars</td>
+</tr>
+<tr>
+<td>6</td>
+<td>LLM hallucinated prerequisites</td>
+<td>Eligibility moved to a deterministic tool; LLM only phrases the verdict</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Grader returned chunk ids that were never retrieved</td>
+<td>Intersect with retrieved ids, keep rank order</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Infinite clarification / retry loops</td>
+<td>Bounded counters (<code>MAX_RETRIES</code>, 2 clarifications), then finalize with an explicit low-confidence caveat</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Interrupted runs lost on app restart; Streamlit reruns the script on every click</td>
+<td>SQLite checkpointer keyed by <code>thread_id</code>; UI rebuilds the pause form from <code>graph.get_state()</code></td>
+</tr>
+<tr>
+<td>10</td>
+<td>Template-generated intent data inflates accuracy</td>
+<td>Hand-written held-out test set with different phrasing</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Franco questions ("kam mara a2dar a3eed madda?") were routed to <em>general</em>, and the document grader accepted off-topic chunks (postponement instead of course repetition) — the answer was wrong yet "grounded"</td>
+<td>Router few-shot Franco examples; grader must first write an English <code>interpretation</code> of the question, then judge <em>direct</em> relevance; the interpretation is reused by <code>generate</code>, <code>grade_answer</code> and <code>rewrite_query</code></td>
+</tr>
+<tr>
+<td>12</td>
+<td>The real course list is a student's transcript PDF: two-column layout, truncated titles ("decision maki"), abbreviations ("op. sys."), typos ("for al"), stray characters ("EBA1204|"), plus personal data</td>
+<td>Transcribed only catalog columns to <code>raw_course_list.csv</code> (no grades, terms, GPA, name or ID); <code>clean_courses.py</code> normalizes titles, validates that every prerequisite code exists, adds Arabic names and levels</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Rewritten queries copied the whole topic list from the prompt and drifted off-topic</td>
+<td>Rewrite prompt limited to the same rule, ≤ 15 words, bilingual, conditioned on the interpretation</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Users do not remember course codes, so selecting passed courses by code and reading codes in answers was unusable</td>
+<td>Pickers show English/Arabic names; tool output and prompts use names; codes stay internal (Section 3.8)</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Two 9B models loaded at once in LM Studio overflowed the 8 GB GPU (replies took ~58 s)</td>
+<td>Load only the model named in <code>.env</code>; a reply now takes 1–3 s</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>5. Experimental Evaluation &amp; Case Studies</h2>
+<h3>5.1 Setup</h3>
+<p>Hardware: laptop with RTX 4060 Laptop GPU (8 GB VRAM), 15.3 GB RAM · LLM: Qwen 3.5 9B (LM Studio, 8 k context, thinking off) ·
+Embeddings: multilingual-e5-base · Vector store: Chroma (cosine) · Eval set: 37 questions
+(18 regulation + 5 hard dialect/Franco regulation, 6 eligibility incl. 1 clarification, 2 e-mail,
+3 general, 3 out-of-scope), Arabic / English / Franco. LLM-as-judge = same local model (see limitations).</p>
+<h3>5.2 Routing (held-out hand-written test set, 37 queries) — measured</h3>
+<table>
+<thead>
+<tr>
+<th>Router</th>
+<th>Accuracy</th>
+<th>Macro-F1</th>
+<th>Mean latency</th>
+<th>LLM calls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LLM only (Qwen 3.5 9B)</td>
+<td>1.000</td>
+<td>1.000</td>
+<td>1596 ms</td>
+<td>100 %</td>
+</tr>
+<tr>
+<td>LoRA only (XLM-R + LoRA r=8)</td>
+<td>0.865</td>
+<td>0.825</td>
+<td>28–215 ms*</td>
+<td>0 %</td>
+</tr>
+<tr>
+<td><strong>Hybrid (LoRA, LLM if conf &lt; 0.80)</strong></td>
+<td>0.973</td>
+<td>0.971</td>
+<td>774 ms</td>
+<td><strong>22 %</strong></td>
+</tr>
+</tbody>
+</table>
+<p>*28 ms measured alone after training; ~215 ms when the GPU is shared with LM Studio.
+The hybrid comes within one query of the LLM while calling it for only ~1 in 5 questions
+(2× faster on average). LoRA alone is weakest on regulation vs. eligibility (both mention courses).</p>
+<h3>5.3 Retrieval relevance (23 regulation questions, gold ids) — measured</h3>
+<p>Index: 137 chunks (24 bylaw articles + 112 real courses + 1 program). The 112 course chunks compete
+with the bylaw articles, so first-pass retrieval is harder than with the small synthetic catalog.</p>
+<table>
+<thead>
+<tr>
+<th>Run</th>
+<th>Hit@k first</th>
+<th>Hit@k final</th>
+<th>Recall first</th>
+<th>Recall final</th>
+<th>MRR final</th>
+<th>Context precision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No self-correction (<code>MAX_RETRIES=0</code>)</td>
+<td>0.783</td>
+<td>0.783</td>
+<td>0.717</td>
+<td>0.717</td>
+<td>0.732</td>
+<td>0.783</td>
+</tr>
+<tr>
+<td><strong>Full (<code>MAX_RETRIES=2</code>)</strong></td>
+<td>0.783</td>
+<td><strong>0.913</strong></td>
+<td>0.717</td>
+<td><strong>0.848</strong></td>
+<td><strong>0.862</strong></td>
+<td><strong>0.899</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The loop was triggered on 5 of 23 questions and recovered the gold chunk in 3 (H01, H03, H05);
+R11 and H02 still failed after 2 retries (mean retries per regulation question: 0.30). The 3 recoveries explain +13 points;
+the rest of the gap is run-to-run variance of the local model (temperature 0.1).</p>
+<h3>5.4 Faithfulness &amp; groundedness — measured</h3>
+<table>
+<thead>
+<tr>
+<th>Run</th>
+<th>Faithfulness (claim-level judge)</th>
+<th>Groundedness (in-graph evaluator)</th>
+<th>Citation validity</th>
+<th>Answer correctness</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No self-correction</td>
+<td>0.768</td>
+<td>0.783</td>
+<td>0.783</td>
+<td>0.696</td>
+</tr>
+<tr>
+<td><strong>Full</strong></td>
+<td><strong>0.899</strong></td>
+<td><strong>0.913</strong></td>
+<td><strong>0.913</strong></td>
+<td><strong>0.870</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Self-correction adds <strong>+17 points of answer correctness</strong> and +13 points of faithfulness.</p>
+<h3>5.5 Latency per route (mean, warm models, RTX 4060 laptop) — measured</h3>
+<table>
+<thead>
+<tr>
+<th>Route</th>
+<th>Mean</th>
+<th>Median</th>
+<th>Max</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>out_of_scope</td>
+<td>0.12 s</td>
+<td>0.06 s</td>
+<td>0.23 s</td>
+</tr>
+<tr>
+<td>general</td>
+<td>2.9 s</td>
+<td>3.0 s</td>
+<td>3.0 s</td>
+</tr>
+<tr>
+<td>eligibility (tool)</td>
+<td>7.0 s</td>
+<td>5.2 s</td>
+<td>19.2 s</td>
+</tr>
+<tr>
+<td>advisor_email (excl. human time)</td>
+<td>5.7 s</td>
+<td>5.7 s</td>
+<td>6.0 s</td>
+</tr>
+<tr>
+<td>regulation (RAG + 2 graders)</td>
+<td>22.9 s</td>
+<td>20.3 s</td>
+<td>47.4 s</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="latency" src="../eval/results/full_latency.png" />
+Self-correction costs ~5 s on average on the regulation route (17.9 s → 22.9 s). Latencies were
+measured with the 8 GB GPU almost full (Qwen 6.1 GB + LoRA router), which slows every LLM call; the
+RAG route makes 4 sequential LLM calls (route fallback, grade docs, generate, grade answer).</p>
+<h3>5.6 Tool &amp; HITL — measured</h3>
+<p>Eligibility accuracy 5/6 (0.83): the one miss (E04, Franco "a2dar asagel data structures and
+algorithms?") was routed to <em>regulation</em> by a confident LoRA prediction, so the tool never ran.
+HITL interrupts fired in 3/3 expected cases (clarification for missing program/courses, approval
+before every e-mail). End-to-end routing accuracy: 0.973.</p>
+<h3>5.7 Case studies (walkthrough screenshots)</h3>
+<ol>
+<li><strong>Conditional routing</strong> — the same session handles a regulation question (RAG path), an
+   eligibility question (tool path) and an out-of-scope question.</li>
+<li><strong>Iterative self-correction</strong> — a Franco question whose first retrieval is judged irrelevant;
+   trace shows <code>rewrite_query</code> (retry 1) and the improved hits.</li>
+</ol>
+<p><img alt="Self-correction trace" src="screenshots/self_correction_trace.jpg" /></p>
+<p><img alt="Answer after self-correction" src="screenshots/self_correction_answer.jpg" /></p>
+<ol start="3">
+<li><strong>HITL clarification</strong> — an eligibility question with no profile → pause → form → resume (screenshot taken before the switch to course names).</li>
+</ol>
+<p><img alt="HITL clarification" src="screenshots/hitl_clarification.jpg" /></p>
+<ol start="4">
+<li><strong>HITL approval</strong> — e-mail draft → revise with feedback → approve → outbox file.</li>
+</ol>
+<p><img alt="E-mail approval" src="screenshots/hitl_email_approval.jpg" /></p>
+<p><img alt="E-mail sent" src="screenshots/hitl_email_sent.jpg" /></p>
+<hr />
+<h2>6. Limitations &amp; Future Work</h2>
+<ul>
+<li><strong>Partly sample data.</strong> The course catalog is real (AI program, 112 courses), but the bylaw text is
+  synthetic; the real bylaw is longer, contains tables and scanned PDFs (needs OCR and table-aware
+  chunking). Credit hours per course are missing from the source list (assumed 3 when estimating),
+  and the catalog has no course descriptions, so "what is this course about" questions are weak.</li>
+<li><strong>Self-judging.</strong> The same 9B model generates and grades; graders share its blind spots.
+  Future: a separate judge model, or human-annotated faithfulness labels.</li>
+<li><strong>Small eval set</strong> (37 questions) → wide confidence intervals; extend to 150+ with advisor-written
+  questions.</li>
+<li><strong>LoRA can be confidently wrong</strong> (0.81 alone): the confidence threshold does not catch every error, e.g. Arabic slang routed out-of-scope at high confidence.</li>
+<li><strong>Router data</strong> is template-generated; collect real anonymized student queries.</li>
+<li><strong>No real student record</strong>: the profile is self-reported; integrate with the SIS via an
+  authenticated API.</li>
+<li><strong>E-mail sending is simulated</strong>; real sending needs OAuth and audit logging.</li>
+<li><strong>Prerequisite logic</strong> supports AND-prerequisites and credit-hour thresholds only; add OR-groups,
+  co-requisites and concurrent registration (Article 11 exception).</li>
+<li><strong>Answer language and citations.</strong> An English question about a course was once answered in Arabic after the
+  switch to bilingual course names, and source citations such as <code>[course-CAI3101]</code> still show the code.</li>
+<li>Future: hybrid BM25 + dense retrieval, re-ranking, query decomposition for multi-part questions,
+  streaming tokens to the UI, multi-turn memory summarisation.</li>
+</ul></body></html>
