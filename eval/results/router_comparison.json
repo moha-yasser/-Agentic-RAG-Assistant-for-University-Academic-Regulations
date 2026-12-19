@@ -1,0 +1,20 @@
+{
+  "llm": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "mean_latency_ms": 1596.2,
+    "llm_call_rate": 1.0
+  },
+  "lora": {
+    "accuracy": 0.865,
+    "macro_f1": 0.825,
+    "mean_latency_ms": 214.7,
+    "llm_call_rate": 0.0
+  },
+  "auto": {
+    "accuracy": 0.973,
+    "macro_f1": 0.971,
+    "mean_latency_ms": 773.6,
+    "llm_call_rate": 0.216
+  }
+}

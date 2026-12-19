@@ -1,0 +1,112 @@
+﻿mode,text,gold,pred
+llm,Is there a limit on how many hours I can take in summer?,regulation,regulation
+llm,لو المعدل بتاعي نزل تحت 2 ايه اللي هيحصل؟,regulation,regulation
+llm,what happens if I miss the final exam with a medical excuse?,regulation,regulation
+llm,ازاي بيتحسب الـ GPA لو عدت مادة؟,regulation,regulation
+llm,How many times can I postpone my enrollment?,regulation,regulation
+llm,شروط مرتبة الشرف ايه؟,regulation,regulation
+llm,what is the course description of Deep Learning?,regulation,regulation
+llm,مادة معالجة اللغات الطبيعية بتدرس ايه؟,regulation,regulation
+llm,el training el meydany kam asbo3?,regulation,regulation
+llm,How many students per graduation project team?,regulation,regulation
+llm,ايه الفرق بين متطلبات الجامعة ومتطلبات الكلية؟,regulation,regulation
+llm,Can transferred courses count in my GPA?,regulation,regulation
+llm,لو اتمسكت بغش ايه العقوبة؟,regulation,regulation
+llm,what's the prerequisite chain for Computer Vision?,regulation,regulation
+llm,"I finished Data Structures and Discrete Structures, am I allowed to take Introduction to AI?",eligibility,eligibility
+llm,ينفع انزل مادة الرؤية بالحاسب وانا لسه مخلصتش الاحتمالات؟,eligibility,eligibility
+llm,am I able to register CAI4901 now?,eligibility,eligibility
+llm,a2dar a5od CAI3103 el term el gay?,eligibility,eligibility
+llm,هل مسموح لي اسجل نظم التشغيل؟,eligibility,eligibility
+llm,"Given my courses, can I sign up for Computer System Security?",eligibility,eligibility
+llm,عايز اعرف لو اقدر اسجل CCS3403 ولا لأ,eligibility,eligibility
+llm,can i take NLP if i passed CAI3101?,eligibility,eligibility
+llm,Please prepare an email to my advisor asking to exceed the credit limit.,advisor_email,advisor_email
+llm,عايزك تكتب للمرشد بتاعي إني عايز استثناء من متطلب سابق,advisor_email,advisor_email
+llm,write my advisor a message requesting late withdrawal,advisor_email,advisor_email
+llm,ektebly resala lel morshed 3ashan a2adem iltemas,advisor_email,advisor_email
+llm,صيغ رسالة للمرشد عن تأجيل الامتحان,advisor_email,advisor_email
+llm,hey there!,general,general
+llm,تمام شكرا جزيلا,general,general
+llm,what languages do you understand?,general,general
+llm,عندك نصايح للمذاكرة قبل الميدترم؟,general,general
+llm,"good evening, how are you?",general,general
+llm,Which football team is the best in Egypt?,out_of_scope,out_of_scope
+llm,اعملي خطة دايت,out_of_scope,out_of_scope
+llm,how do I install Windows 11?,out_of_scope,out_of_scope
+llm,what's the exchange rate of the euro?,out_of_scope,out_of_scope
+llm,احكيلي قصة قبل النوم,out_of_scope,out_of_scope
+lora,Is there a limit on how many hours I can take in summer?,regulation,regulation
+lora,لو المعدل بتاعي نزل تحت 2 ايه اللي هيحصل؟,regulation,regulation
+lora,what happens if I miss the final exam with a medical excuse?,regulation,regulation
+lora,ازاي بيتحسب الـ GPA لو عدت مادة؟,regulation,regulation
+lora,How many times can I postpone my enrollment?,regulation,regulation
+lora,شروط مرتبة الشرف ايه؟,regulation,regulation
+lora,what is the course description of Deep Learning?,regulation,regulation
+lora,مادة معالجة اللغات الطبيعية بتدرس ايه؟,regulation,regulation
+lora,el training el meydany kam asbo3?,regulation,regulation
+lora,How many students per graduation project team?,regulation,regulation
+lora,ايه الفرق بين متطلبات الجامعة ومتطلبات الكلية؟,regulation,regulation
+lora,Can transferred courses count in my GPA?,regulation,regulation
+lora,لو اتمسكت بغش ايه العقوبة؟,regulation,regulation
+lora,what's the prerequisite chain for Computer Vision?,regulation,regulation
+lora,"I finished Data Structures and Discrete Structures, am I allowed to take Introduction to AI?",eligibility,eligibility
+lora,ينفع انزل مادة الرؤية بالحاسب وانا لسه مخلصتش الاحتمالات؟,eligibility,eligibility
+lora,am I able to register CAI4901 now?,eligibility,eligibility
+lora,a2dar a5od CAI3103 el term el gay?,eligibility,eligibility
+lora,هل مسموح لي اسجل نظم التشغيل؟,eligibility,eligibility
+lora,"Given my courses, can I sign up for Computer System Security?",eligibility,eligibility
+lora,عايز اعرف لو اقدر اسجل CCS3403 ولا لأ,eligibility,eligibility
+lora,can i take NLP if i passed CAI3101?,eligibility,eligibility
+lora,Please prepare an email to my advisor asking to exceed the credit limit.,advisor_email,advisor_email
+lora,عايزك تكتب للمرشد بتاعي إني عايز استثناء من متطلب سابق,advisor_email,advisor_email
+lora,write my advisor a message requesting late withdrawal,advisor_email,advisor_email
+lora,ektebly resala lel morshed 3ashan a2adem iltemas,advisor_email,out_of_scope
+lora,صيغ رسالة للمرشد عن تأجيل الامتحان,advisor_email,advisor_email
+lora,hey there!,general,general
+lora,تمام شكرا جزيلا,general,general
+lora,what languages do you understand?,general,regulation
+lora,عندك نصايح للمذاكرة قبل الميدترم؟,general,regulation
+lora,"good evening, how are you?",general,general
+lora,Which football team is the best in Egypt?,out_of_scope,out_of_scope
+lora,اعملي خطة دايت,out_of_scope,regulation
+lora,how do I install Windows 11?,out_of_scope,general
+lora,what's the exchange rate of the euro?,out_of_scope,out_of_scope
+lora,احكيلي قصة قبل النوم,out_of_scope,out_of_scope
+auto,Is there a limit on how many hours I can take in summer?,regulation,regulation
+auto,لو المعدل بتاعي نزل تحت 2 ايه اللي هيحصل؟,regulation,regulation
+auto,what happens if I miss the final exam with a medical excuse?,regulation,regulation
+auto,ازاي بيتحسب الـ GPA لو عدت مادة؟,regulation,regulation
+auto,How many times can I postpone my enrollment?,regulation,regulation
+auto,شروط مرتبة الشرف ايه؟,regulation,regulation
+auto,what is the course description of Deep Learning?,regulation,regulation
+auto,مادة معالجة اللغات الطبيعية بتدرس ايه؟,regulation,regulation
+auto,el training el meydany kam asbo3?,regulation,regulation
+auto,How many students per graduation project team?,regulation,regulation
+auto,ايه الفرق بين متطلبات الجامعة ومتطلبات الكلية؟,regulation,regulation
+auto,Can transferred courses count in my GPA?,regulation,regulation
+auto,لو اتمسكت بغش ايه العقوبة؟,regulation,regulation
+auto,what's the prerequisite chain for Computer Vision?,regulation,regulation
+auto,"I finished Data Structures and Discrete Structures, am I allowed to take Introduction to AI?",eligibility,eligibility
+auto,ينفع انزل مادة الرؤية بالحاسب وانا لسه مخلصتش الاحتمالات؟,eligibility,eligibility
+auto,am I able to register CAI4901 now?,eligibility,eligibility
+auto,a2dar a5od CAI3103 el term el gay?,eligibility,eligibility
+auto,هل مسموح لي اسجل نظم التشغيل؟,eligibility,eligibility
+auto,"Given my courses, can I sign up for Computer System Security?",eligibility,eligibility
+auto,عايز اعرف لو اقدر اسجل CCS3403 ولا لأ,eligibility,eligibility
+auto,can i take NLP if i passed CAI3101?,eligibility,eligibility
+auto,Please prepare an email to my advisor asking to exceed the credit limit.,advisor_email,advisor_email
+auto,عايزك تكتب للمرشد بتاعي إني عايز استثناء من متطلب سابق,advisor_email,advisor_email
+auto,write my advisor a message requesting late withdrawal,advisor_email,advisor_email
+auto,ektebly resala lel morshed 3ashan a2adem iltemas,advisor_email,advisor_email
+auto,صيغ رسالة للمرشد عن تأجيل الامتحان,advisor_email,advisor_email
+auto,hey there!,general,general
+auto,تمام شكرا جزيلا,general,general
+auto,what languages do you understand?,general,general
+auto,عندك نصايح للمذاكرة قبل الميدترم؟,general,regulation
+auto,"good evening, how are you?",general,general
+auto,Which football team is the best in Egypt?,out_of_scope,out_of_scope
+auto,اعملي خطة دايت,out_of_scope,out_of_scope
+auto,how do I install Windows 11?,out_of_scope,out_of_scope
+auto,what's the exchange rate of the euro?,out_of_scope,out_of_scope
+auto,احكيلي قصة قبل النوم,out_of_scope,out_of_scope

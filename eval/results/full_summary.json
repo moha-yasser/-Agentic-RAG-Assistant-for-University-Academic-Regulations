@@ -1,0 +1,50 @@
+{
+  "tag": "full",
+  "max_retries": 2,
+  "router": "config",
+  "n": 37,
+  "routing_accuracy": 0.973,
+  "retrieval": {
+    "hit_first": 0.783,
+    "hit_final": 0.913,
+    "recall_first": 0.717,
+    "recall_final": 0.848,
+    "mrr_first": 0.732,
+    "mrr_final": 0.862
+  },
+  "context_precision": 0.899,
+  "faithfulness": 0.899,
+  "groundedness": 0.913,
+  "citation_validity": 0.913,
+  "answer_correctness": 0.87,
+  "mean_retries_regulation": 0.304,
+  "eligibility_accuracy": 0.833,
+  "hitl_trigger_rate": 1.0,
+  "latency_ms_by_route": {
+    "advisor_email": {
+      "mean": 5666.0,
+      "median": 5666.0,
+      "max": 5973
+    },
+    "eligibility": {
+      "mean": 7003.0,
+      "median": 5208.0,
+      "max": 19225
+    },
+    "general": {
+      "mean": 2926.0,
+      "median": 2977.0,
+      "max": 3035
+    },
+    "out_of_scope": {
+      "mean": 116.0,
+      "median": 58.0,
+      "max": 232
+    },
+    "regulation": {
+      "mean": 22887.0,
+      "median": 20261.0,
+      "max": 47438
+    }
+  }
+}

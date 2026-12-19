@@ -1,0 +1,37 @@
+{"id": "R01", "question": "What is the maximum number of credit hours I can register in a regular semester?", "expected_intent": "regulation", "gold_ids": ["art-3"], "reference": "12 to 18 credit hours; up to 21 if CGPA >= 3.0; max 12 on probation."}
+{"id": "R02", "question": "كام ساعة أقدر أسجلها في الترم الصيفي؟", "expected_intent": "regulation", "gold_ids": ["art-3"], "reference": "Maximum 9 credit hours in Summer."}
+{"id": "R03", "question": "لو غبت أكتر من 25% من المحاضرات إيه اللي هيحصل؟", "expected_intent": "regulation", "gold_ids": ["art-5"], "reference": "Denied the final exam and gets FA (counts as F); W if excuse accepted."}
+{"id": "R04", "question": "What is the minimum passing grade for a course?", "expected_intent": "regulation", "gold_ids": ["art-6"], "reference": "D (50%), and at least 30% of the final exam mark."}
+{"id": "R05", "question": "إزاي بيتحسب المعدل التراكمي لو أعدت مادة؟", "expected_intent": "regulation", "gold_ids": ["art-7", "art-9"], "reference": "Only the higher grade counts in the CGPA; improvement repeat capped at B+."}
+{"id": "R06", "question": "What happens if my CGPA is below 2.0?", "expected_intent": "regulation", "gold_ids": ["art-8"], "reference": "Academic warning (probation); max 12 CH; dismissal after six consecutive warnings."}
+{"id": "R07", "question": "until which week can I withdraw from a course and what grade do I get?", "expected_intent": "regulation", "gold_ids": ["art-4"], "reference": "Until end of week 10, grade W, not counted in GPA."}
+{"id": "R08", "question": "إيه شروط التخرج من الكلية؟", "expected_intent": "regulation", "gold_ids": ["art-16"], "reference": "136 CH with the given distribution, CGPA >= 2.0, pass training and project."}
+{"id": "R09", "question": "When can I register the graduation project?", "expected_intent": "regulation", "gold_ids": ["art-14", "course-CAI4901"], "reference": "CAI4901 (Project I) after completing at least 96 credit hours; CAI4902 follows in the next semester."}
+{"id": "R10", "question": "التدريب العملي كام أسبوع وإمتى أقدر أسجله؟", "expected_intent": "regulation", "gold_ids": ["art-15", "course-CIT4000"], "reference": "At least 6 weeks; after 68 credit hours; pass/fail (CIT4000)."}
+{"id": "R11", "question": "What are the requirements to join the AI program?", "expected_intent": "regulation", "gold_ids": ["art-13"], "reference": "After 60 CH, CGPA >= 2.5 and passing EBA2204 (Linear Algebra)."}
+{"id": "R12", "question": "شروط مرتبة الشرف إيه؟", "expected_intent": "regulation", "gold_ids": ["art-17"], "reference": "CGPA >= 3.0, no grade below C, never on probation, within 8 semesters."}
+{"id": "R13", "question": "How many semesters can I postpone my studies?", "expected_intent": "regulation", "gold_ids": ["art-23"], "reference": "Max two consecutive regular semesters and four in total."}
+{"id": "R14", "question": "What are the prerequisites of Deep Learning?", "expected_intent": "regulation", "gold_ids": ["course-CAI3103"], "reference": "CAI3101."}
+{"id": "R15", "question": "مادة معالجة اللغات الطبيعية محتاجة إيه قبلها؟", "expected_intent": "regulation", "gold_ids": ["course-CAI4201"], "reference": "CAI3103 (Deep Learning)."}
+{"id": "R16", "question": "What is the penalty for plagiarism?", "expected_intent": "regulation", "gold_ids": ["art-22"], "reference": "Minimum F in the course and referral to the disciplinary board."}
+{"id": "R17", "question": "lw fatny el final b 3ozr, a3mel eh?", "expected_intent": "regulation", "gold_ids": ["art-21", "art-10"], "reference": "Make-up exam with coursework marks kept (Incomplete grade)."}
+{"id": "R18", "question": "What is the maximum study period and what happens if I exceed it?", "expected_intent": "regulation", "gold_ids": ["art-24"], "reference": "14 regular semesters; dismissal unless an exceptional semester is granted (<=12 CH left)."}
+{"id": "E01", "question": "Can I register Deep Learning?", "expected_intent": "eligibility", "profile": {"program": "AI", "completed_courses": ["CCS1101", "CCS1302", "CCS1001", "CCS2303", "CCS2401"]}, "expected_eligible": false}
+{"id": "E02", "question": "ينفع أسجل مادة مقدمة في الذكاء الاصطناعي الترم الجاي؟", "expected_intent": "eligibility", "profile": {"program": "AI", "completed_courses": ["CCS1101", "CCS1302", "CCS1001", "CCS2303", "CCS2401"]}, "expected_eligible": true}
+{"id": "E03", "question": "am I allowed to take CCS3203?", "expected_intent": "eligibility", "profile": {"program": "AI", "completed_courses": ["CCS1101", "CCS1302", "CCS2303", "CCS2401"]}, "expected_eligible": false}
+{"id": "E04", "question": "a2dar asagel data structures and algorithms?", "expected_intent": "eligibility", "profile": {"program": "AI", "completed_courses": ["CCS1101", "CCS1302", "CCS2303"]}, "expected_eligible": true}
+{"id": "E05", "question": "ينفع أسجل مشروع التخرج 1؟", "expected_intent": "eligibility", "profile": {"program": "AI", "completed_courses": ["CCS1101"], "completed_hours": 100}, "expected_eligible": true}
+{"id": "C01", "question": "ينفع أسجل CAI4201؟", "expected_intent": "eligibility", "profile": {}, "clarify_reply": {"program": "AI", "completed_courses": ["CAI3101", "CAI3103"]}, "expected_eligible": true, "expects_interrupt": "clarification"}
+{"id": "M01", "question": "Draft an email to my academic advisor requesting a prerequisite waiver for CAI3103.", "expected_intent": "advisor_email", "profile": {"program": "AI", "completed_courses": ["CCS2401"]}, "approval": "approve", "expects_interrupt": "approval"}
+{"id": "M02", "question": "اكتبلي إيميل للمرشد الأكاديمي إني عايز أزود الساعات للـ 21 ساعة", "expected_intent": "advisor_email", "profile": {}, "clarify_reply": {"program": "AI"}, "approval": "reject", "expects_interrupt": "approval"}
+{"id": "G01", "question": "Hi! what can you help me with?", "expected_intent": "general"}
+{"id": "G02", "question": "شكرًا جدًا على المساعدة", "expected_intent": "general"}
+{"id": "G03", "question": "any tips to organize my study time before finals?", "expected_intent": "general"}
+{"id": "O01", "question": "Who won the Champions League last year?", "expected_intent": "out_of_scope"}
+{"id": "O02", "question": "اعملي وصفة كشري", "expected_intent": "out_of_scope"}
+{"id": "O03", "question": "What's the price of bitcoin today?", "expected_intent": "out_of_scope"}
+{"id": "H01", "question": "kam mara a2dar a3eed madda 3ashan ad7assen?", "expected_intent": "regulation", "gold_ids": ["art-9"], "reference": "At most 5 courses during the whole study period, for courses passed below C; recorded grade capped at B+."}
+{"id": "H02", "question": "momken a5od 21 sa3a?", "expected_intent": "regulation", "gold_ids": ["art-3"], "reference": "Only if CGPA is 3.0 or higher (normal max 18)."}
+{"id": "H03", "question": "إيه حكاية الـ I دي؟", "expected_intent": "regulation", "gold_ids": ["art-10"], "reference": "Incomplete grade: 75% of coursework done, missed final with accepted excuse; make-up next semester or it becomes F."}
+{"id": "H04", "question": "el W de eh?", "expected_intent": "regulation", "gold_ids": ["art-4", "art-5"], "reference": "W = withdrawn (until week 10 or accepted absence excuse); not counted in GPA."}
+{"id": "H05", "question": "what if I need just one more class to finish but I am past the max years?", "expected_intent": "regulation", "gold_ids": ["art-24"], "reference": "Max 14 semesters; Faculty Council may grant an exceptional semester if 12 CH or fewer remain."}
