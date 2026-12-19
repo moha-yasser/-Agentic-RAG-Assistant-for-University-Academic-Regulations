@@ -1,0 +1,10 @@
+{
+  "labels": [
+    "regulation",
+    "eligibility",
+    "advisor_email",
+    "general",
+    "out_of_scope"
+  ],
+  "base_model": "xlm-roberta-base"
+}
